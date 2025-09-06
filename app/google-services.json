@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "104027258124",
+    "project_id": "cj-curryrecipes101",
+    "storage_bucket": "cj-curryrecipes101.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104027258124:android:4c0c268f4a9efea83bdd29",
+        "android_client_info": {
+          "package_name": "com.example.plcoding.curryrecipesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCk6LRCIHczqyQtmSUYohCZuKI3hviV4mQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
